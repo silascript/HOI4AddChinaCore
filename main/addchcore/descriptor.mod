@@ -1,6 +1,6 @@
-version="5.2"
+version="6.0"
 tags={
 	"Historical"
 }
 name="AddChinaCore"
-supported_version="1.14.*"
+supported_version="1.16.*"
