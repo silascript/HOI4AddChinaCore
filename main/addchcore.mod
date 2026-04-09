@@ -1,4 +1,4 @@
-version="7.0"
+version="7.1"
 name="AddChinaCore"
 path="mod/addchcore/"
 tags={

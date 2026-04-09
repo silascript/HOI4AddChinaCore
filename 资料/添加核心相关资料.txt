@@ -1,0 +1,56 @@
+
+添加代码：
+
+add_core_of = CHI
+add_core_of = PRC
+
+
+添加文件与相关地区ID：
+
+文件名:地区id
+
+40-USSR:40
+322-Tibet:322
+329-Tannu Tuva:329
+330-Mongolia:330
+404-Saykhin:404
+405-Atyrau:405
+408-Vladivostok:408
+409-Khabarovsk:409
+434-Arunachal Pradesh:434
+525-South Korea:525
+526-Okinawa:526
+527-North Korea:527
+537-South Sakhalin:537
+560-TS 2:560
+561-TS 3:561
+563-TS 5:563
+564-TS 6:564
+565-TS 7:565
+566-TS 8:566
+567-TS 9:567
+585-Uzbekistan:585
+586-Kyrgyzstan:586
+588-Some Mountains:588
+589-Eastern Kazakhstan:589
+640-Mandalay:640
+654-sov state 8:654
+655-North Sakhalin:655
+657-Border state:657
+670-Laos:670
+671-Annam:671
+732-Pamir:732
+742-Stalinabad:742
+757-Shigatse:757
+758-Ngari:758
+817-Gobi:817
+818-Khovd:818
+819-Dornod:819
+820-Khovsgol:820
+993-Kentung and Yawnghwe:993
+998-Sagaing:998
+999-Federated Shan States:999
+1017 - Trung Bo:1017
+1028 - Hamgyong:1028
+1029 - Gangwon:1029
+
