@@ -1,0 +1,13 @@
+add_china_core_category = {
+	icon = generic_nationalism
+	# priority = -100
+	# allowed = {
+	# 	OR = {
+	# 		tag = CHI
+	# 		tag = PRC
+	# 	}
+	# }
+	visible = {
+		# always = yes
+	}
+}

@@ -1,0 +1,323 @@
+# 核心领土添加决议组
+add_china_core_category = {
+	# 添加中华民国核心领土
+	add_CHI_core_0 = {
+		# icon = generic_formable_nations
+		# picture = GFX_decision_cat_generic_scandinavia
+		cost = 0
+		# allowed = {
+		# }
+		# 只能点一次
+		fire_only_once = yes
+		allowed = {
+			tag = CHI
+			# NOT = {
+			# 	has_global_flag = add_CHI_core_0_flag
+			# }
+		}
+
+		visible = {
+			# always = yes
+			# NOT = {
+			# 	has_global_flag = add_CHI_core_0_flag
+			# }
+		}
+		# 执行效果
+		complete_effect = {
+			# 添加核心
+			40 = {
+				add_core_of = CHI
+			}
+			322 = {
+				add_core_of = CHI
+			}
+			329 = {
+				add_core_of = CHI
+			}
+			330 = {
+				add_core_of = CHI
+			}
+			404 = {
+				add_core_of = CHI
+			}
+			405 = {
+				add_core_of = CHI
+			}
+			408 = {
+				add_core_of = CHI
+			}
+			409 = {
+				add_core_of = CHI
+			}
+			434 = {
+				add_core_of = CHI
+			}
+			525 = {
+				add_core_of = CHI
+			}
+			526 = {
+				add_core_of = CHI
+			}
+			527 = {
+				add_core_of = CHI
+			}
+			537 = {
+				add_core_of = CHI
+			}
+			560 = {
+				add_core_of = CHI
+			}
+			561 = {
+				add_core_of = CHI
+			}
+			563 = {
+				add_core_of = CHI
+			}
+			564 = {
+				add_core_of = CHI
+			}
+			565 = {
+				add_core_of = CHI
+			}
+			566 = {
+				add_core_of = CHI
+			}
+			567 = {
+				add_core_of = CHI
+			}
+			585 = {
+				add_core_of = CHI
+			}
+			586 = {
+				add_core_of = CHI
+			}
+			588 = {
+				add_core_of = CHI
+			}
+			589 = {
+				add_core_of = CHI
+			}
+			640 = {
+				add_core_of = CHI
+			}
+			654 = {
+				add_core_of = CHI
+			}
+			655 = {
+				add_core_of = CHI
+			}
+			657 = {
+				add_core_of = CHI
+			}
+			670 = {
+				add_core_of = CHI
+			}
+			671 = {
+				add_core_of = CHI
+			}
+			732 = {
+				add_core_of = CHI
+			}
+			742 = {
+				add_core_of = CHI
+			}
+			757 = {
+				add_core_of = CHI
+			}
+			758 = {
+				add_core_of = CHI
+			}
+			817 = {
+				add_core_of = CHI
+			}
+			818 = {
+				add_core_of = CHI
+			}
+			819 = {
+				add_core_of = CHI
+			}
+			820 = {
+				add_core_of = CHI
+			}
+			993 = {
+				add_core_of = CHI
+			}
+			998 = {
+				add_core_of = CHI
+			}
+			999 = {
+				add_core_of = CHI
+			}
+			1017 = {
+				add_core_of = CHI
+			}
+			1028 = {
+				add_core_of = CHI
+			}
+			1029 = {
+				add_core_of = CHI
+			}
+		}
+		available = {
+			is_ai = no
+		}
+	}
+	# 添加中共核心领土
+	add_PRC_core_0 = {
+		# icon = generic_formable_nations
+		# picture = GFX_decision_cat_generic_scandinavia
+		cost = 0
+		# allowed = {
+		# }
+		# 只能点一次
+		fire_only_once = yes
+		allowed = {
+			tag = PRC
+		}
+		visible = {
+			# always = yes
+			# NOT = {
+			# 	has_global_flag = add_PRC_core_0_flag
+			# }
+		}
+		available = {
+			is_ai = no
+		}
+		# 执行效果
+		complete_effect = {
+			# 添加核心
+			40 = {
+				add_core_of = PRC
+			}
+			322 = {
+				add_core_of = PRC
+			}
+			329 = {
+				add_core_of = PRC
+			}
+			330 = {
+				add_core_of = PRC
+			}
+			404 = {
+				add_core_of = PRC
+			}
+			405 = {
+				add_core_of = PRC
+			}
+			408 = {
+				add_core_of = PRC
+			}
+			409 = {
+				add_core_of = PRC
+			}
+			434 = {
+				add_core_of = PRC
+			}
+			525 = {
+				add_core_of = PRC
+			}
+			526 = {
+				add_core_of = PRC
+			}
+			527 = {
+				add_core_of = PRC
+			}
+			537 = {
+				add_core_of = PRC
+			}
+			560 = {
+				add_core_of = PRC
+			}
+			561 = {
+				add_core_of = PRC
+			}
+			563 = {
+				add_core_of = PRC
+			}
+			564 = {
+				add_core_of = PRC
+			}
+			565 = {
+				add_core_of = PRC
+			}
+			566 = {
+				add_core_of = PRC
+			}
+			567 = {
+				add_core_of = PRC
+			}
+			585 = {
+				add_core_of = PRC
+			}
+			586 = {
+				add_core_of = PRC
+			}
+			588 = {
+				add_core_of = PRC
+			}
+			589 = {
+				add_core_of = PRC
+			}
+			640 = {
+				add_core_of = PRC
+			}
+			654 = {
+				add_core_of = PRC
+			}
+			655 = {
+				add_core_of = PRC
+			}
+			657 = {
+				add_core_of = PRC
+			}
+			670 = {
+				add_core_of = PRC
+			}
+			671 = {
+				add_core_of = PRC
+			}
+			732 = {
+				add_core_of = PRC
+			}
+			742 = {
+				add_core_of = PRC
+			}
+			757 = {
+				add_core_of = PRC
+			}
+			758 = {
+				add_core_of = PRC
+			}
+			817 = {
+				add_core_of = PRC
+			}
+			818 = {
+				add_core_of = PRC
+			}
+			819 = {
+				add_core_of = PRC
+			}
+			820 = {
+				add_core_of = PRC
+			}
+			993 = {
+				add_core_of = PRC
+			}
+			998 = {
+				add_core_of = PRC
+			}
+			999 = {
+				add_core_of = PRC
+			}
+			1017 = {
+				add_core_of = PRC
+			}
+			1028 = {
+				add_core_of = PRC
+			}
+			1029 = {
+				add_core_of = PRC
+			}
+		}
+	}
+}
