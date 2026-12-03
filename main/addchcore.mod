@@ -1,7 +1,7 @@
-version="9.0"
+version="10.0"
 name="AddChinaCore"
 path="mod/addchcore/"
 tags={
 	"Historical"
 }
-supported_version="1.19.*"
+supported_version="1.20.*"
